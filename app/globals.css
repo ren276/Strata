@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #0A0A0A;
+  --color-background-secondary: #111111;
+  --color-accent: #FF5C00;
+  --color-accent-bright: #FF7A29;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #E0DDD8;
+  --color-ui-dark: #1E1E1E;
+  
+  --font-bebas: var(--font-bebas-neue), system-ui, sans-serif;
+  --font-clash: 'Clash Display', system-ui, sans-serif;
+  --font-satoshi: 'Satoshi', system-ui, sans-serif;
+  --font-space: var(--font-space-mono), monospace;
+}
+
+:root {
+  background-color: var(--color-background);
+  color: var(--color-text-primary);
+}
+
+body {
+  font-family: var(--font-satoshi);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background-color: var(--color-accent);
+  color: white;
+}
