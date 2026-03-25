@@ -53,7 +53,7 @@ export const BetaCapture = () => {
         </h2>
         
         <p className="font-satoshi text-white/90 text-lg md:text-xl mb-10 max-w-lg mx-auto">
-          Strata is currently in private beta testing. Drop your email — we'll send you access directly.
+          Runova is currently in private beta testing. Drop your email — we'll send you access directly.
         </p>
 
         <div className="max-w-md mx-auto h-[60px] relative">
@@ -117,7 +117,7 @@ export const BetaCapture = () => {
           No spam. No noise. Just your beta invite.
           <br className="sm:hidden" />
           <span className="hidden sm:inline"> | </span> 
-           Or reach us directly at hello@strata.app
+           Or reach us directly at hello@runova.app
         </p>
       </div>
     </section>

@@ -33,15 +33,15 @@ export const Navbar = () => {
         {/* Logo */}
         <Link href="/" className="flex items-center gap-3 group">
           <Image 
-            src="/images/strata-logo.png" 
-            alt="Strata Icon" 
+            src="/images/runova-logo.png" 
+            alt="Runova App Icon" 
             width={36} 
             height={36} 
             className="w-9 h-9 object-contain group-hover:scale-105 transition-transform"
             unoptimized
           />
           <span className="font-bebas text-3xl tracking-widest text-white group-hover:text-[--color-accent] transition-colors pt-1 hidden sm:inline-block">
-            STRATA
+            RUNOVA
           </span>
         </Link>
 

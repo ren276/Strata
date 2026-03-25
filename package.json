@@ -1,6 +1,7 @@
 {
-  "name": "website",
+  "name": "runova",
   "version": "0.1.0",
+  "author": "Sandesh Verma",
   "private": true,
   "scripts": {
     "dev": "next dev",

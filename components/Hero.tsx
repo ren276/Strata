@@ -52,7 +52,7 @@ export const Hero = () => {
           transition={{ duration: 0.8, delay: 1 }}
           className="font-satoshi text-lg md:text-xl text-[--color-text-secondary] max-w-[500px] mb-12"
         >
-          Strata turns your Strava activities into cinema-level stories.
+          Runova turns your Strava activities into cinema-level stories.
           Built for athletes who create.
         </motion.p>
 
@@ -91,15 +91,15 @@ export const Hero = () => {
           className="mt-16 flex items-center gap-4 opacity-70 hover:opacity-100 transition-opacity cursor-default"
         >
           <Image
-            src="/images/strata-logo.png"
-            alt="Strata App Icon"
+            src="/images/runova-logo.png"
+            alt="Runova App Icon"
             width={44}
             height={44}
             className="w-11 h-11 rounded-2xl shadow-[0_0_25px_rgba(255,92,0,0.3)]"
             unoptimized
           />
           <div className="text-left">
-            <div className="font-bebas text-2xl text-white tracking-widest leading-none">STRATA</div>
+            <div className="font-bebas text-2xl text-white tracking-widest leading-none">RUNOVA</div>
             <div className="font-space text-[10px] text-[--color-accent] tracking-widest uppercase">for strava athletes</div>
           </div>
         </motion.div>

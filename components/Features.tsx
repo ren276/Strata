@@ -60,7 +60,7 @@ export const Features = () => {
       <div className="max-w-7xl mx-auto">
         <div className="mb-20">
           <p className="font-space text-sm tracking-widest text-[--color-accent] font-medium mb-4">
-            WHAT STRATA DOES
+            WHAT RUNOVA DOES
           </p>
           <h2 className="font-clash text-4xl md:text-5xl lg:text-6xl font-semibold text-white max-w-2xl leading-[1.1]">
             Built different.

@@ -17,8 +17,8 @@ const spaceMono = Space_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Strata | Your run. Your story. No filter needed.",
-  description: "Strata turns your Strava activities into cinema-level stories. Built for athletes who create.",
+  title: "Runova | Your run. Your story. No filter needed.",
+  description: "Runova turns your Strava activities into cinema-level stories. Built for athletes who create. Developed by Sandesh Verma.",
 };
 
 export default function RootLayout({

@@ -41,16 +41,16 @@ export const Footer = () => {
         </div>
 
         <div className="flex flex-col md:flex-row items-center gap-2 md:gap-4 text-xs font-space text-[--color-text-secondary]">
-          <span>© 2025 Strata. All rights reserved.</span>
+          <span>© 2025 Runova. All rights reserved.</span>
           <span className="hidden md:inline">·</span>
-          <span>Built with ❤️ and sweat.</span>
+          <span>Made by Sandesh Verma with ❤️ and sweat.</span>
         </div>
       </div>
 
       {/* Large faint background text */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 select-none pointer-events-none w-full overflow-hidden flex justify-center opacity-[0.03]">
         <span className="font-bebas text-[20vw] leading-none text-white whitespace-nowrap">
-          STRATA
+          RUNOVA
         </span>
       </div>
     </footer>
